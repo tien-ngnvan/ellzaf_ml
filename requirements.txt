@@ -1,0 +1,10 @@
+numpy==1.23.5
+mxnet==1.9.1
+timm
+einops>=0.7.0
+opencv-python
+scipy==1.14.1
+lightning
+wandb
+
+# conda install conda-forge::cudnn

@@ -1,0 +1,14 @@
+torchrun --nnodes 1 --nproc_per_node=2 ellzaf_ml/train.py \
+    --model-type "ghostfacenetv1" \
+    --project-wandb 'PretrainGFN' \
+    --data-dir 'data/faces_emore' \
+    --device "0,1" \
+    --weights "" \
+    --use-wandb \
+    --do-train \
+    --do-eval \
+    --epochs 100 \
+    --batch-size 4 \
+    --warmup 0.1 \
+    --learning-rate 1e-3 \
+    --lrf 1e-3
